@@ -1,8 +1,7 @@
 # Detailed Project Report (DPR): Soil Farming Agent
 
 **Author:** Roshan Singh  
-**Internship:** Unified Mentor  
-**Date:** August 13, 2025
+**Internship:** Unified Mentor
 
 ## 1. Abstract
 Soil Farming Agent is a web platform that connects farmers and distributors and helps publish and discover soil and service information. It prioritizes a clean UI, responsive design, and secure data handling using modern web tooling.
