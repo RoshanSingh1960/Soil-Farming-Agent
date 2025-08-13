@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - Soil Farming Agent</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="index.html" class="navbar-brand">
+                <img src="img/logo.png" alt="Soil Farming Agent Logo" class="logo">
+                SoilFarmingAgent
+            </a>
+            <ul class="nav-links">
+                <li><a href="user-dashboard.html" class="nav-item active">Dashboard</a></li>
+                <li><a href="#soil-details" class="nav-item">Soil Details</a></li>
+                <li><a href="#distributor-details" class="nav-item">Distributors</a></li>
+                <li><a href="#" id="logout-btn" class="nav-item nav-button">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>Welcome, User!</h3>
+            </div>
+            <ul class="sidebar-nav">
+                <li><a href="#soil-details" class="sidebar-item active">View Soil Details</a></li>
+                <li><a href="#distributor-details" class="sidebar-item">View Distributor Details</a></li>
+            </ul>
+        </aside>
+
+        <section class="dashboard-content">
+            <div id="soil-details" class="content-panel active">
+                <h2>View Soil Details</h2>
+                <div class="filter-sort-controls">
+                    <input type="text" id="soil-search" placeholder="Search soil type...">
+                    <select id="soil-filter">
+                        <option value="all">All Properties</option>
+                        <option value="sandy">Sandy</option>
+                        <option value="clay">Clay</option>
+                        <option value="loamy">Loamy</option>
+                    </select>
+                </div>
+                <div class="data-grid" id="soil-data-grid">
+                    <!-- Soil data cards will be dynamically loaded here by JS -->
+                    <div class="data-card">
+                        <h3>Loamy Soil</h3>
+                        <p><strong>pH:</strong> 6.5 - 7.5</p>
+                        <p><strong>Texture:</strong> Balanced sand, silt, clay</p>
+                        <p><strong>Suitable Crops:</strong> Corn, Wheat, Vegetables</p>
+                    </div>
+                    <div class="data-card">
+                        <h3>Clay Soil</h3>
+                        <p><strong>pH:</strong> 5.0 - 6.0</p>
+                        <p><strong>Texture:</strong> Fine particles, high water retention</p>
+                        <p><strong>Suitable Crops:</strong> Rice, Beans, Berries</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="distributor-details" class="content-panel hidden">
+                <h2>View Distributor Details</h2>
+                <div class="filter-sort-controls">
+                    <input type="text" id="distributor-search" placeholder="Search distributor...">
+                    <select id="distributor-filter">
+                        <option value="all">All Products</option>
+                        <option value="seeds">Seeds</option>
+                        <option value="fertilizers">Fertilizers</option>
+                        <option value="equipment">Equipment</option>
+                    </select>
+                </div>
+                <div class="data-grid" id="distributor-data-grid">
+                    <!-- Distributor data cards will be dynamically loaded here by JS -->
+                    <div class="data-card">
+                        <h3>GreenGrow Seeds</h3>
+                        <p><strong>Products:</strong> Corn, Wheat, Vegetable Seeds</p>
+                        <p><strong>Location:</strong> Agriland, CA</p>
+                        <p><strong>Contact:</strong> info@greengrow.com</p>
+                    </div>
+                    <div class="data-card">
+                        <h3>FarmSupply Hub</h3>
+                        <p><strong>Products:</strong> Organic Fertilizers, Irrigation Systems</p>
+                        <p><strong>Location:</strong> Harvest Town, TX</p>
+                        <p><strong>Contact:</strong> sales@farmsupply.com</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Soil Farming Agent. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="js/firebase-config.js"></script>
+    <script type="module" src="js/script.js"></script> 
+    <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Soil Farming Agent</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="index.html" class="navbar-brand" id="homeLink">
+                <img src="img/logo.png" alt="Logo" class="logo"> 
+                Soil Farming Agent
+            </a>
+            <ul class="nav-links" id="nav-menu"> 
+                <li><a href="index.html" class="nav-item">Home</a></li>
+                <li><a href="user-dashboard.html" class="nav-item">User Dashboard</a></li>
+                <li><a href="admin-dashboard.html" class="nav-item">Admin Dashboard</a></li>
+                <li><a href="login.html" class="nav-item" id="loginNavLink">Login</a></li>
+                <li><a href="signup.html" class="nav-item" id="registerNavLink">Register</a></li>
+                <li><button id="logoutButton" style="display: none;" class="nav-item nav-button">Logout</button></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <div class="dashboard-content">
+            <h2>Admin Dashboard</h2>
+
+            <div class="content-panel"> 
+                <h3>Post New Soil Details</h3>
+                <form id="postSoilForm" class="data-form">
+                    <div class="input-group">
+                        <label for="soilName">Soil Name:</label>
+                        <input type="text" id="soilName" name="soilName" placeholder="e.g., Loamy Soil" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="soilType">Soil Type:</label>
+                        <input type="text" id="soilType" name="soilType" placeholder="e.g., Alluvial" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="soilpH">pH Value:</label>
+                        <input type="number" id="soilpH" name="soilpH" step="0.1" placeholder="e.g., 6.5" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="soilNutrients">Nutrients:</label>
+                        <input type="text" id="soilNutrients" name="soilNutrients" placeholder="e.g., NPK, Organic Matter" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="suitableCrops">Suitable Crops:</label>
+                        <input type="text" id="suitableCrops" name="suitableCrops" placeholder="e.g., Wheat, Rice, Cotton" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Add Soil Details</button>
+                </form>
+            </div>
+
+            <div class="content-panel"> 
+                <h3>Post New Distributor Details</h3>
+                <form id="postDistributorForm" class="data-form">
+                    <div class="input-group">
+                        <label for="distributorName">Distributor Name:</label>
+                        <input type="text" id="distributorName" name="distributorName" placeholder="e.g., AgriSupply Co." required>
+                    </div>
+                    <div class="input-group">
+                        <label for="distributorContact">Contact Info:</label>
+                        <input type="text" id="distributorContact" name="distributorContact" placeholder="e.g., +1234567890, info@agrisupply.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="distributorLocation">Location:</label>
+                        <input type="text" id="distributorLocation" name="distributorLocation" placeholder="e.g., City, State, Country" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="distributorProducts">Products:</label>
+                        <input type="text" id="distributorProducts" name="distributorProducts" placeholder="e.g., Seeds, Fertilizers, Pesticides" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Add Distributor Details</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Soil Farming Agent. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div> 
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script type="module" src="js/firebase-config.js"></script>
+    <script type="module" src="js/script.js"></script> 
+    <script type="module" src="js/admin.js"></script>
+</body>
+</html>
